@@ -1,0 +1,12 @@
+name: flutter_modbus_kit
+description: Transport-agnostic Modbus RTU/TCP toolkit for Dart and Flutter. Codec, register maps, TCP transport and a built-in slave simulator.
+version: 0.1.0
+homepage: https://github.com/DaCentSi/flutter_modbus_kit
+repository: https://github.com/DaCentSi/flutter_modbus_kit
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^4.0.0
