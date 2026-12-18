@@ -8,7 +8,8 @@
 
 ```yaml
 dependencies:
-  flutter_modbus_kit: ^0.1.0
+  flutter_modbus_kit:
+    git: https://github.com/DaCentSi/flutter_modbus_kit
 ```
 
 ## 快速开始
